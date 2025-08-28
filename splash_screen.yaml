@@ -6,6 +6,10 @@ flutter_native_splash:
   image: assets/logo.png
   color: "#d4e4ed"
   branding: assets/branding.png
+  # dark mode
+  image_dark: "assets/logo_dark.png"
+  color_dark: "#1c1c1c"
+  branding_dark: "assets/branding_dark.png"
   # especific for android 12
   android_12:
     image: "assets/android_logo.png"
